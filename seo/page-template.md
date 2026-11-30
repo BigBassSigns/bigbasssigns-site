@@ -54,7 +54,7 @@ Same skeleton. List every city and town in that county from the CSV. Link a city
 ## Copy rules
 
 - Never invent jobs, clients, reviews, or photos. Do not add a photo unless the file is already in `photos/` and it shows that subject.
-- Never advertise wraps.
+- Never advertise vehicle or trailer wraps. No wraps in copy, ads, or schema.
 - No prompt language. No house street address in the body.
 - Customer-facing. Email `Sales@BigBassSigns.com` first.
 
