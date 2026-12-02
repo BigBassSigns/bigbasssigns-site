@@ -14,6 +14,15 @@ main img:not(.hero-img){
 @media(max-width:900px){
   main img:not(.hero-img){max-height:240px}
 }
+main img.posted-board{
+  max-height:280px;
+  width:auto;
+  max-width:100%;
+  object-fit:contain;
+}
+@media(max-width:900px){
+  main img.posted-board{max-height:200px}
+}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 header{background:#000;color:#fff;position:sticky;top:0;z-index:40}
 header a{color:#fff;text-decoration:none}
