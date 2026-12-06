@@ -64,8 +64,11 @@ nav.menu .sub a:hover,nav.menu a:hover,nav.menu summary:hover{background:#222}
 .hero.inner.hero-business{min-height:280px;padding:16px 0 14px}
 .hero-business .hero-img{object-fit:cover;object-position:center}
 .hero-business h1{margin:6px 0 8px}
-.hero-landuse{background-image:none}
-.hero-landuse > img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 40%;z-index:0;pointer-events:none}
+.hero-landuse{background-image:none;flex-direction:column;align-items:stretch}
+.hero-landuse::before{content:none}
+.hero-landuse .hero-img{position:relative;inset:auto;width:auto;height:auto;max-width:100%;max-height:280px;object-fit:contain;object-position:center;z-index:2;pointer-events:none;margin:0 0 16px}
+.alpental-note{padding:16px 0 0}
+.alpental-note p{margin:0;max-width:58ch}
 .hero-construction{
   width:100vw;
   margin-left:calc(50% - 50vw);
@@ -110,6 +113,7 @@ h3{font-size:1.08rem}
 .card h3{margin:0 16px 8px}
 .card p{margin:0 16px;color:var(--muted)}
 main .card img{width:100%;height:180px;object-fit:cover;object-position:center 30%;margin:0 0 14px}
+main .card img.construction-card-img{max-height:220px;object-fit:cover}
 .cols{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .strip{display:flex;flex-wrap:wrap;gap:22px;font-weight:700;margin-top:8px}
 ul.tight{padding-left:1.15rem}
@@ -173,6 +177,7 @@ footer li{margin:6px 0}
   .hero-construction{min-height:220px}
   .brand img{height:46px}
   main .card img{height:200px}
+  .hero-landuse .hero-img{max-height:200px}
   .wrap:has(> .shots),
   .wrap:has(> .shots.right){grid-template-columns:1fr}
   .wrap:has(> .shots) > .shots,
