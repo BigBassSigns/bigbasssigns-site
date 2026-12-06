@@ -34,6 +34,7 @@ const redirects = {
   "/swppp": "/Construction-Stages/environmental-swppp-tree-protection",
   "/land-use-signs": "/Sign-Details/Land-Use-Signs",
   "/service-area/seattle-sdci-signs": "/Sign-Details/Land-Use-Signs",
+  "/service-area/sammamish-land-use-signs": "/service-area/Sammamish",
   "/contact-us/schedule-consultation": "/contact",
   "/stickers": "/vehicles",
   "/stickers/carpet-stickers": "/carpet-decals",
