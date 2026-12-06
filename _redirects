@@ -21,6 +21,7 @@
 /sign-details/construction-safety-signs /Sign-Details/Construction-Safety-Signs 301
 /sign-details/grant-agency-funded /Sign-Details/Grant-Agency-Funded 301
 /construction-stages/environmental-swppp-tree-protection /Construction-Stages/environmental-swppp-tree-protection 301
+/construction-stages/directional-signage /Construction-Stages/directional-signage 301
 /Vehicles /vehicles 301
 /Construction /construction 301
 /Contact /contact 301
@@ -34,6 +35,8 @@
 /stickers/equipment /equipment 301
 /stickers/marketing /vehicles 301
 /stickers/hard-hat /vehicles 301
+/stickers/custom /vehicles 301
+/stickers/boats /boat-letters 301
 /signs/yard /business/banners 301
 /outdoor_signs /construction 301
 /Sign-Details/Business-Services /business 301
@@ -41,3 +44,5 @@
 /big-bass-signs/Team /about 301
 /Construction-Stages/who-you-are /about 301
 /banners /business/banners 301
+/Big-Bass-Signs-Full-Quote /contact 301
+/Privacy-Policy /privacy-policy 301
