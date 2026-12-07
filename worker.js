@@ -101,6 +101,14 @@ const canonicalPaths = [
   "/service-area/Lake-Forest-Park",
   "/service-area/Woodway",
   "/service-area/Shoreline",
+  "/service-area/Covington",
+  "/service-area/Maple-Valley",
+  "/service-area/North-Bend",
+  "/service-area/Federal-Way",
+  "/service-area/Auburn",
+  "/service-area/Black-Diamond",
+  "/service-area/Algona",
+  "/service-area/Pacific",
 ];
 
 const canonicalByLower = Object.fromEntries(
