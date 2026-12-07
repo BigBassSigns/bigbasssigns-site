@@ -23,6 +23,15 @@ main img.posted-board{
 @media(max-width:900px){
   main img.posted-board{max-height:200px}
 }
+main img.goat-banner{
+  max-height:280px;
+  width:auto;
+  max-width:100%;
+  object-fit:contain;
+}
+@media(max-width:900px){
+  main img.goat-banner{max-height:200px}
+}
 
 .aframe-refresh{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
 .aframe-refresh figure{margin:0}
