@@ -23,13 +23,13 @@ Edit this static site in place. Do not create a second site or a navy/orange the
 
 - Construction: land use, SWPPP, safety, boards/install, grants, `/Construction-Stages`
 - Business: banners, storefront, directional, A-frame and sandwich boards (`/business/a-frame-signs`)
-- Vehicles: lettering, stickers, truck door kits, `/boat-letters`, `/carpet-decals`, `/specials/truck-logo-packages`. Never advertise wraps.
+- Vehicles: lettering, stickers, truck door kits, `/boat-letters`, `/carpet-decals`, `/specials/truck-logo-packages`. Never advertise vehicle or trailer wraps. No wraps in copy, ads, or schema.
 - About: shop, `/home/equipment`, `/service-area`
 - Contact: `/contact`
 
 Keep old Google Sites URLs for Ads: `/Sign-Details/*`, `/Construction-Stages/*`, `/service-area/*`, `/home/equipment`. Do not delete old paths; add a 301 in `_redirects` if a URL moves.
 
-City, town, and county pages are tracked in `seo/locations.csv` and built from `seo/page-template.md` under `/service-area`. There is no priority-city cap.
+City, town, and county pages are tracked in `seo/locations.csv` and built from `seo/page-template.md` under `/service-area`. There is no five-city cap and no priority-city cap.
 
 ## Photos — Cursor owns this
 
@@ -42,7 +42,7 @@ Do not use `photos/business-01.jpg` as wrap portfolio (Chris’s truck).
 
 Customer-facing, AdWords-rich, audience-tailored. No prompt language on the site. No house street address. Email `Sales@BigBassSigns.com` first. License `BIGBABS743C4` in the footer only.
 
-Never invent jobs, clients, reviews, or photos. Never advertise wraps.
+Never invent jobs, clients, reviews, or photos. Never advertise vehicle or trailer wraps. No wraps in copy, ads, or schema.
 
 ## Deploy
 
