@@ -101,6 +101,14 @@ const canonicalPaths = [
   "/service-area/Lake-Forest-Park",
   "/service-area/Woodway",
   "/service-area/Shoreline",
+  "/service-area/Milton",
+  "/service-area/La-Conner",
+  "/service-area/Skagit-County",
+  "/service-area/Mount-Vernon",
+  "/service-area/Darrington",
+  "/service-area/Burlington",
+  "/service-area/Skykomish",
+  "/service-area/Enumclaw",
 ];
 
 const canonicalByLower = Object.fromEntries(
