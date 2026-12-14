@@ -2,7 +2,7 @@ name,county,type,population,distance_from_lynnwood_miles,status,url
 Snohomish County,Snohomish,county,879700,10.7,built,/service-area/Snohomish-County
 Arlington,Snohomish,city,23390,24.7,unbuilt,/service-area/Arlington
 Brier,Snohomish,city,6630,2.8,built,/service-area/Brier
-Darrington,Snohomish,town,1520,43.7,unbuilt,/service-area/Darrington
+Darrington,Snohomish,town,1520,43.7,built,/service-area/Darrington
 Edmonds,Snohomish,city,43770,2.7,built,/service-area/Edmonds
 Everett,Snohomish,city,114900,10.7,built,/service-area/Everett
 Gold Bar,Snohomish,city,2420,28.3,unbuilt,/service-area/Gold-Bar
@@ -32,7 +32,7 @@ Clyde Hill,King,city,3100,14.3,unbuilt,/service-area/Clyde-Hill
 Covington,King,city,22200,33.3,unbuilt,/service-area/Covington
 Des Moines,King,city,33690,30.4,unbuilt,/service-area/Des-Moines
 Duvall,King,city,8910,16.6,unbuilt,/service-area/Duvall
-Enumclaw,King,city,13440,45.7,unbuilt,/service-area/Enumclaw
+Enumclaw,King,city,13440,45.7,built,/service-area/Enumclaw
 Federal Way,King,city,103000,35.8,unbuilt,/service-area/Federal-Way
 Hunts Point,King,town,455,13.3,unbuilt,/service-area/Hunts-Point
 Issaquah,King,city,41590,22.9,unbuilt,/service-area/Issaquah
@@ -43,7 +43,7 @@ Lake Forest Park,King,city,13700,4.9,built,/service-area/Lake-Forest-Park
 Maple Valley,King,city,29340,34.2,unbuilt,/service-area/Maple-Valley
 Medina,King,city,2915,14.2,unbuilt,/service-area/Medina
 Mercer Island,King,city,25870,18.6,unbuilt,/service-area/Mercer-Island
-Milton,King,city,8965,39.9,unbuilt,/service-area/Milton
+Milton,King,city,8965,39.9,built,/service-area/Milton
 Newcastle,King,city,13940,21.5,unbuilt,/service-area/Newcastle
 Normandy Park,King,city,6860,27.4,unbuilt,/service-area/Normandy-Park
 North Bend,King,city,8700,34.2,unbuilt,/service-area/North-Bend
@@ -54,7 +54,7 @@ Sammamish,King,city,68500,20.3,built,/service-area/Sammamish
 SeaTac,King,city,33210,26.6,unbuilt,/service-area/SeaTac
 Seattle,King,city,823400,14.7,unbuilt,/service-area/Seattle
 Shoreline,King,city,64710,5.4,built,/service-area/Shoreline
-Skykomish,King,town,165,44.6,unbuilt,/service-area/Skykomish
+Skykomish,King,town,165,44.6,built,/service-area/Skykomish
 Snoqualmie,King,city,14550,28.2,unbuilt,/service-area/Snoqualmie
 Tukwila,King,city,23290,24.4,unbuilt,/service-area/Tukwila
 Woodinville,King,city,14350,8.7,built,/service-area/Woodinville
@@ -63,14 +63,14 @@ Island County,Island,county,89000,32.1,unbuilt,/service-area/Island-County
 Coupeville,Island,town,2035,32.1,unbuilt,/service-area/Coupeville
 Langley,Island,city,1205,15.2,unbuilt,/service-area/Langley
 Oak Harbor,Island,city,24930,35.5,unbuilt,/service-area/Oak-Harbor
-Skagit County,Skagit,county,135350,40.6,unbuilt,/service-area/Skagit-County
+Skagit County,Skagit,county,135350,40.6,built,/service-area/Skagit-County
 Anacortes,Skagit,city,18410,48.0,unbuilt,/service-area/Anacortes
-Burlington,Skagit,city,11200,44.1,unbuilt,/service-area/Burlington
+Burlington,Skagit,city,11200,44.1,built,/service-area/Burlington
 Concrete,Skagit,town,815,54.7,unbuilt,/service-area/Concrete
 Hamilton,Skagit,town,290,49.9,unbuilt,/service-area/Hamilton
-La Conner,Skagit,town,1000,40.0,unbuilt,/service-area/La-Conner
+La Conner,Skagit,town,1000,40.0,built,/service-area/La-Conner
 Lyman,Skagit,town,445,49.2,unbuilt,/service-area/Lyman
-Mount Vernon,Skagit,city,36090,40.6,unbuilt,/service-area/Mount-Vernon
+Mount Vernon,Skagit,city,36090,40.6,built,/service-area/Mount-Vernon
 Sedro-Woolley,Skagit,city,13520,47.3,unbuilt,/service-area/Sedro-Woolley
 Whatcom County,Whatcom,county,242250,64.3,unbuilt,/service-area/Whatcom-County
 Bellingham,Whatcom,city,99030,64.3,unbuilt,/service-area/Bellingham
