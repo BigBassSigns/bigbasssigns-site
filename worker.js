@@ -101,6 +101,14 @@ const canonicalPaths = [
   "/service-area/Lake-Forest-Park",
   "/service-area/Woodway",
   "/service-area/Shoreline",
+  "/service-area/Whatcom-County",
+  "/service-area/Bellingham",
+  "/service-area/Ferndale",
+  "/service-area/Everson",
+  "/service-area/Nooksack",
+  "/service-area/Lynden",
+  "/service-area/Sumas",
+  "/service-area/Blaine",
 ];
 
 const canonicalByLower = Object.fromEntries(
