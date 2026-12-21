@@ -72,11 +72,11 @@ La Conner,Skagit,town,1000,40.0,unbuilt,/service-area/La-Conner
 Lyman,Skagit,town,445,49.2,unbuilt,/service-area/Lyman
 Mount Vernon,Skagit,city,36090,40.6,unbuilt,/service-area/Mount-Vernon
 Sedro-Woolley,Skagit,city,13520,47.3,unbuilt,/service-area/Sedro-Woolley
-Whatcom County,Whatcom,county,242250,64.3,unbuilt,/service-area/Whatcom-County
-Bellingham,Whatcom,city,99030,64.3,unbuilt,/service-area/Bellingham
-Blaine,Whatcom,city,6775,82.6,unbuilt,/service-area/Blaine
-Everson,Whatcom,city,3320,74.9,unbuilt,/service-area/Everson
-Ferndale,Whatcom,city,17240,72.0,unbuilt,/service-area/Ferndale
-Lynden,Whatcom,city,17220,77.8,unbuilt,/service-area/Lynden
-Nooksack,Whatcom,city,1895,75.9,unbuilt,/service-area/Nooksack
-Sumas,Whatcom,city,1835,80.6,unbuilt,/service-area/Sumas
+Whatcom County,Whatcom,county,242250,64.3,built,/service-area/Whatcom-County
+Bellingham,Whatcom,city,99030,64.3,built,/service-area/Bellingham
+Blaine,Whatcom,city,6775,82.6,built,/service-area/Blaine
+Everson,Whatcom,city,3320,74.9,built,/service-area/Everson
+Ferndale,Whatcom,city,17240,72.0,built,/service-area/Ferndale
+Lynden,Whatcom,city,17220,77.8,built,/service-area/Lynden
+Nooksack,Whatcom,city,1895,75.9,built,/service-area/Nooksack
+Sumas,Whatcom,city,1835,80.6,built,/service-area/Sumas
