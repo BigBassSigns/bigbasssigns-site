@@ -48,3 +48,40 @@
 /banners /business/banners 301
 /Big-Bass-Signs-Full-Quote /contact 301
 /Privacy-Policy /privacy-policy 301
+
+# Removed city pages → /service-area/Snohomish-County
+/service-area/Arlington /service-area/Snohomish-County 301
+/service-area/Gold-Bar /service-area/Snohomish-County 301
+/service-area/Granite-Falls /service-area/Snohomish-County 301
+/service-area/Lake-Stevens /service-area/Snohomish-County 301
+/service-area/Marysville /service-area/Snohomish-County 301
+/service-area/Mukilteo /service-area/Snohomish-County 301
+/service-area/Snohomish /service-area/Snohomish-County 301
+/service-area/Stanwood /service-area/Snohomish-County 301
+/service-area/Sultan /service-area/Snohomish-County 301
+
+# Removed city pages → /service-area/King-County
+/service-area/Beaux-Arts-Village /service-area/King-County 301
+/service-area/Bellevue /service-area/King-County 301
+/service-area/Burien /service-area/King-County 301
+/service-area/Carnation /service-area/King-County 301
+/service-area/Clyde-Hill /service-area/King-County 301
+/service-area/Des-Moines /service-area/King-County 301
+/service-area/Duvall /service-area/King-County 301
+/service-area/Hunts-Point /service-area/King-County 301
+/service-area/Issaquah /service-area/King-County 301
+/service-area/Kenmore /service-area/King-County 301
+/service-area/Kent /service-area/King-County 301
+/service-area/Medina /service-area/King-County 301
+/service-area/Mercer-Island /service-area/King-County 301
+/service-area/Newcastle /service-area/King-County 301
+/service-area/Normandy-Park /service-area/King-County 301
+/service-area/Renton /service-area/King-County 301
+/service-area/SeaTac /service-area/King-County 301
+/service-area/Snoqualmie /service-area/King-County 301
+/service-area/Tukwila /service-area/King-County 301
+/service-area/Yarrow-Point /service-area/King-County 301
+
+# Removed city pages → /service-area
+/service-area/Island-County /service-area 301
+/service-area/Langley /service-area 301
