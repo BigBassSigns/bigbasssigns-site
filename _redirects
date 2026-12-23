@@ -85,3 +85,40 @@
 # Removed city pages → /service-area
 /service-area/Island-County /service-area 301
 /service-area/Langley /service-area 301
+
+# Lowercase variants → /service-area/Snohomish-County
+/service-area/arlington /service-area/Snohomish-County 301
+/service-area/gold-bar /service-area/Snohomish-County 301
+/service-area/granite-falls /service-area/Snohomish-County 301
+/service-area/lake-stevens /service-area/Snohomish-County 301
+/service-area/marysville /service-area/Snohomish-County 301
+/service-area/mukilteo /service-area/Snohomish-County 301
+/service-area/snohomish /service-area/Snohomish-County 301
+/service-area/stanwood /service-area/Snohomish-County 301
+/service-area/sultan /service-area/Snohomish-County 301
+
+# Lowercase variants → /service-area/King-County
+/service-area/beaux-arts-village /service-area/King-County 301
+/service-area/bellevue /service-area/King-County 301
+/service-area/burien /service-area/King-County 301
+/service-area/carnation /service-area/King-County 301
+/service-area/clyde-hill /service-area/King-County 301
+/service-area/des-moines /service-area/King-County 301
+/service-area/duvall /service-area/King-County 301
+/service-area/hunts-point /service-area/King-County 301
+/service-area/issaquah /service-area/King-County 301
+/service-area/kenmore /service-area/King-County 301
+/service-area/kent /service-area/King-County 301
+/service-area/medina /service-area/King-County 301
+/service-area/mercer-island /service-area/King-County 301
+/service-area/newcastle /service-area/King-County 301
+/service-area/normandy-park /service-area/King-County 301
+/service-area/renton /service-area/King-County 301
+/service-area/seatac /service-area/King-County 301
+/service-area/snoqualmie /service-area/King-County 301
+/service-area/tukwila /service-area/King-County 301
+/service-area/yarrow-point /service-area/King-County 301
+
+# Lowercase variants → /service-area
+/service-area/island-county /service-area 301
+/service-area/langley /service-area 301
