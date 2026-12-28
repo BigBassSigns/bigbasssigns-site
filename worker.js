@@ -138,6 +138,13 @@ const canonicalPaths = [
   "/service-area/Lake-Forest-Park",
   "/service-area/Woodway",
   "/service-area/Shoreline",
+  "/service-area/Coupeville",
+  "/service-area/Oak-Harbor",
+  "/service-area/Anacortes",
+  "/service-area/Sedro-Woolley",
+  "/service-area/Lyman",
+  "/service-area/Hamilton",
+  "/service-area/Concrete",
 ];
 
 const canonicalByLower = Object.fromEntries(

@@ -60,18 +60,18 @@ Tukwila,King,city,23290,24.4,unbuilt,/service-area/Tukwila
 Woodinville,King,city,14350,8.7,built,/service-area/Woodinville
 Yarrow Point,King,town,1130,13.3,unbuilt,/service-area/Yarrow-Point
 Island County,Island,county,89000,32.1,unbuilt,/service-area/Island-County
-Coupeville,Island,town,2035,32.1,unbuilt,/service-area/Coupeville
+Coupeville,Island,town,2035,32.1,built,/service-area/Coupeville
 Langley,Island,city,1205,15.2,unbuilt,/service-area/Langley
-Oak Harbor,Island,city,24930,35.5,unbuilt,/service-area/Oak-Harbor
+Oak Harbor,Island,city,24930,35.5,built,/service-area/Oak-Harbor
 Skagit County,Skagit,county,135350,40.6,unbuilt,/service-area/Skagit-County
-Anacortes,Skagit,city,18410,48.0,unbuilt,/service-area/Anacortes
+Anacortes,Skagit,city,18410,48.0,built,/service-area/Anacortes
 Burlington,Skagit,city,11200,44.1,unbuilt,/service-area/Burlington
-Concrete,Skagit,town,815,54.7,unbuilt,/service-area/Concrete
-Hamilton,Skagit,town,290,49.9,unbuilt,/service-area/Hamilton
+Concrete,Skagit,town,815,54.7,built,/service-area/Concrete
+Hamilton,Skagit,town,290,49.9,built,/service-area/Hamilton
 La Conner,Skagit,town,1000,40.0,unbuilt,/service-area/La-Conner
-Lyman,Skagit,town,445,49.2,unbuilt,/service-area/Lyman
+Lyman,Skagit,town,445,49.2,built,/service-area/Lyman
 Mount Vernon,Skagit,city,36090,40.6,unbuilt,/service-area/Mount-Vernon
-Sedro-Woolley,Skagit,city,13520,47.3,unbuilt,/service-area/Sedro-Woolley
+Sedro-Woolley,Skagit,city,13520,47.3,built,/service-area/Sedro-Woolley
 Whatcom County,Whatcom,county,242250,64.3,unbuilt,/service-area/Whatcom-County
 Bellingham,Whatcom,city,99030,64.3,unbuilt,/service-area/Bellingham
 Blaine,Whatcom,city,6775,82.6,unbuilt,/service-area/Blaine
