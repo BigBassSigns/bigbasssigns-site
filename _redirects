@@ -52,73 +52,57 @@
 # Removed city pages → /service-area/Snohomish-County
 /service-area/Arlington /service-area/Snohomish-County 301
 /service-area/Gold-Bar /service-area/Snohomish-County 301
-/service-area/Granite-Falls /service-area/Snohomish-County 301
-/service-area/Lake-Stevens /service-area/Snohomish-County 301
-/service-area/Marysville /service-area/Snohomish-County 301
-/service-area/Mukilteo /service-area/Snohomish-County 301
-/service-area/Snohomish /service-area/Snohomish-County 301
 /service-area/Stanwood /service-area/Snohomish-County 301
-/service-area/Sultan /service-area/Snohomish-County 301
 
 # Removed city pages → /service-area/King-County
-/service-area/Beaux-Arts-Village /service-area/King-County 301
-/service-area/Bellevue /service-area/King-County 301
-/service-area/Burien /service-area/King-County 301
-/service-area/Carnation /service-area/King-County 301
-/service-area/Clyde-Hill /service-area/King-County 301
 /service-area/Des-Moines /service-area/King-County 301
-/service-area/Duvall /service-area/King-County 301
-/service-area/Hunts-Point /service-area/King-County 301
-/service-area/Issaquah /service-area/King-County 301
-/service-area/Kenmore /service-area/King-County 301
 /service-area/Kent /service-area/King-County 301
-/service-area/Medina /service-area/King-County 301
-/service-area/Mercer-Island /service-area/King-County 301
-/service-area/Newcastle /service-area/King-County 301
 /service-area/Normandy-Park /service-area/King-County 301
-/service-area/Renton /service-area/King-County 301
 /service-area/SeaTac /service-area/King-County 301
 /service-area/Snoqualmie /service-area/King-County 301
-/service-area/Tukwila /service-area/King-County 301
-/service-area/Yarrow-Point /service-area/King-County 301
 
 # Removed city pages → /service-area
 /service-area/Island-County /service-area 301
-/service-area/Langley /service-area 301
 
 # Lowercase variants → /service-area/Snohomish-County
 /service-area/arlington /service-area/Snohomish-County 301
 /service-area/gold-bar /service-area/Snohomish-County 301
-/service-area/granite-falls /service-area/Snohomish-County 301
-/service-area/lake-stevens /service-area/Snohomish-County 301
-/service-area/marysville /service-area/Snohomish-County 301
-/service-area/mukilteo /service-area/Snohomish-County 301
-/service-area/snohomish /service-area/Snohomish-County 301
 /service-area/stanwood /service-area/Snohomish-County 301
-/service-area/sultan /service-area/Snohomish-County 301
 
 # Lowercase variants → /service-area/King-County
-/service-area/beaux-arts-village /service-area/King-County 301
-/service-area/bellevue /service-area/King-County 301
-/service-area/burien /service-area/King-County 301
-/service-area/carnation /service-area/King-County 301
-/service-area/clyde-hill /service-area/King-County 301
 /service-area/des-moines /service-area/King-County 301
-/service-area/duvall /service-area/King-County 301
-/service-area/hunts-point /service-area/King-County 301
-/service-area/issaquah /service-area/King-County 301
-/service-area/kenmore /service-area/King-County 301
 /service-area/kent /service-area/King-County 301
-/service-area/medina /service-area/King-County 301
-/service-area/mercer-island /service-area/King-County 301
-/service-area/newcastle /service-area/King-County 301
 /service-area/normandy-park /service-area/King-County 301
-/service-area/renton /service-area/King-County 301
 /service-area/seatac /service-area/King-County 301
 /service-area/snoqualmie /service-area/King-County 301
-/service-area/tukwila /service-area/King-County 301
-/service-area/yarrow-point /service-area/King-County 301
 
 # Lowercase variants → /service-area
 /service-area/island-county /service-area 301
-/service-area/langley /service-area 301
+
+# Lowercase city URLs → canonical city pages
+/service-area/mukilteo /service-area/Mukilteo 301
+/service-area/kenmore /service-area/Kenmore 301
+/service-area/snohomish /service-area/Snohomish 301
+/service-area/yarrow-point /service-area/Yarrow-Point 301
+/service-area/hunts-point /service-area/Hunts-Point 301
+/service-area/seattle /service-area/Seattle 301
+/service-area/medina /service-area/Medina 301
+/service-area/clyde-hill /service-area/Clyde-Hill 301
+/service-area/langley /service-area/Langley 301
+/service-area/lake-stevens /service-area/Lake-Stevens 301
+/service-area/bainbridge-island /service-area/Bainbridge-Island 301
+/service-area/duvall /service-area/Duvall 301
+/service-area/poulsbo /service-area/Poulsbo 301
+/service-area/bellevue /service-area/Bellevue 301
+/service-area/beaux-arts-village /service-area/Beaux-Arts-Village 301
+/service-area/marysville /service-area/Marysville 301
+/service-area/mercer-island /service-area/Mercer-Island 301
+/service-area/newcastle /service-area/Newcastle 301
+/service-area/carnation /service-area/Carnation 301
+/service-area/issaquah /service-area/Issaquah 301
+/service-area/sultan /service-area/Sultan 301
+/service-area/granite-falls /service-area/Granite-Falls 301
+/service-area/tukwila /service-area/Tukwila 301
+/service-area/burien /service-area/Burien 301
+/service-area/renton /service-area/Renton 301
+/service-area/port-orchard /service-area/Port-Orchard 301
