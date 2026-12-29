@@ -42,7 +42,7 @@ Three `application/ld+json` blocks:
 - `section` > `wrap prose`:
   - Unique local copy. Name the jurisdiction (city letter vs county letter), where the place sits relative to Lynnwood, and what to send. Do not paste another city's paragraphs.
   - Link to `/service-area`.
-  - Link to the county hub: `/service-area/Snohomish-County`, `/service-area/King-County`, `/service-area/Whatcom-County`, `/service-area/Skagit-County`, or `/service-area/Island-County`.
+  - Link to the county hub: `/service-area/Snohomish-County`, `/service-area/King-County`, `/service-area/Whatcom-County`, `/service-area/Skagit-County`, `/service-area/Island-County`, or `/service-area/Kitsap-County`. If that hub is not built yet, link `/service-area` instead.
   - Link the service pages that fit (land use, construction signs, the county notice page, banners). Link a neighboring city only when that page exists.
   - Visible FAQ: `h2` Common questions, then `h3` plus a paragraph, matching the FAQ schema word for word.
 - Footer: copy from the other service-area pages. License `BIGBABS743C4` stays in the footer only.
@@ -68,7 +68,7 @@ Same skeleton. List every city and town in that county from the CSV. Link a city
 - `distance_from_lynnwood_miles`: straight-line statute miles from the Census 2024 gazetteer internal point of Lynnwood city (47.828979, -122.300672) to that place's internal point, one decimal. A county row uses the county seat: Everett, Seattle, Bellingham, Mount Vernon, Coupeville.
 - `status`: `built` or `unbuilt`.
 - `url`: pages that already exist keep the live path. New pages use `/service-area/` plus the name with spaces turned into hyphens (`Mountlake Terrace` becomes `/service-area/Mountlake-Terrace`). County hubs use `/service-area/Snohomish-County` and the same pattern for the other counties.
-- Covered counties: every incorporated city and town in Snohomish, King, Whatcom, Skagit, and Island, plus one hub row per county. Census designated places are not rows.
+- Covered counties: every incorporated city and town in Snohomish, King, Whatcom, Skagit, Island, and Kitsap, plus one hub row per county. Census designated places are not rows. Kitsap County uses Bremerton as the county-seat distance.
 
 ## Keywords
 

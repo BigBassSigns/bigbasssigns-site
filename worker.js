@@ -39,39 +39,17 @@ const redirects = {
   // Removed city pages → /service-area/Snohomish-County
   "/service-area/arlington": "/service-area/Snohomish-County",
   "/service-area/gold-bar": "/service-area/Snohomish-County",
-  "/service-area/granite-falls": "/service-area/Snohomish-County",
-  "/service-area/lake-stevens": "/service-area/Snohomish-County",
-  "/service-area/marysville": "/service-area/Snohomish-County",
-  "/service-area/mukilteo": "/service-area/Snohomish-County",
-  "/service-area/snohomish": "/service-area/Snohomish-County",
   "/service-area/stanwood": "/service-area/Snohomish-County",
-  "/service-area/sultan": "/service-area/Snohomish-County",
 
   // Removed city pages → /service-area/King-County
-  "/service-area/beaux-arts-village": "/service-area/King-County",
-  "/service-area/bellevue": "/service-area/King-County",
-  "/service-area/burien": "/service-area/King-County",
-  "/service-area/carnation": "/service-area/King-County",
-  "/service-area/clyde-hill": "/service-area/King-County",
   "/service-area/des-moines": "/service-area/King-County",
-  "/service-area/duvall": "/service-area/King-County",
-  "/service-area/hunts-point": "/service-area/King-County",
-  "/service-area/issaquah": "/service-area/King-County",
-  "/service-area/kenmore": "/service-area/King-County",
   "/service-area/kent": "/service-area/King-County",
-  "/service-area/medina": "/service-area/King-County",
-  "/service-area/mercer-island": "/service-area/King-County",
-  "/service-area/newcastle": "/service-area/King-County",
   "/service-area/normandy-park": "/service-area/King-County",
-  "/service-area/renton": "/service-area/King-County",
   "/service-area/seatac": "/service-area/King-County",
   "/service-area/snoqualmie": "/service-area/King-County",
-  "/service-area/tukwila": "/service-area/King-County",
-  "/service-area/yarrow-point": "/service-area/King-County",
 
   // Removed city pages → /service-area
   "/service-area/island-county": "/service-area",
-  "/service-area/langley": "/service-area",
   "/contact-us/schedule-consultation": "/contact",
   "/stickers": "/vehicles",
   "/stickers/carpet-stickers": "/carpet-decals",
@@ -138,6 +116,32 @@ const canonicalPaths = [
   "/service-area/Lake-Forest-Park",
   "/service-area/Woodway",
   "/service-area/Shoreline",
+  "/service-area/Mukilteo",
+  "/service-area/Kenmore",
+  "/service-area/Snohomish",
+  "/service-area/Yarrow-Point",
+  "/service-area/Hunts-Point",
+  "/service-area/Seattle",
+  "/service-area/Medina",
+  "/service-area/Clyde-Hill",
+  "/service-area/Langley",
+  "/service-area/Lake-Stevens",
+  "/service-area/Bainbridge-Island",
+  "/service-area/Duvall",
+  "/service-area/Poulsbo",
+  "/service-area/Bellevue",
+  "/service-area/Beaux-Arts-Village",
+  "/service-area/Marysville",
+  "/service-area/Mercer-Island",
+  "/service-area/Newcastle",
+  "/service-area/Carnation",
+  "/service-area/Issaquah",
+  "/service-area/Sultan",
+  "/service-area/Granite-Falls",
+  "/service-area/Tukwila",
+  "/service-area/Burien",
+  "/service-area/Renton",
+  "/service-area/Port-Orchard",
   "/service-area/Coupeville",
   "/service-area/Oak-Harbor",
   "/service-area/Anacortes",
@@ -151,16 +155,52 @@ const canonicalByLower = Object.fromEntries(
   canonicalPaths.map((p) => [p.toLowerCase(), p])
 );
 
+const CANONICAL_HOST = "www.bigbasssigns.com";
+const CANONICAL_ORIGIN = "https://www.bigbasssigns.com";
+const APEX_HOST = "bigbasssigns.com";
+
+function requestHost(request, url) {
+  return (request.headers.get("host") || url.hostname).split(":")[0].toLowerCase();
+}
+
+function requestIsHttp(request, url) {
+  if (url.protocol === "http:") return true;
+  const visitor = request.headers.get("cf-visitor") || "";
+  if (/"scheme"\s*:\s*"http"/i.test(visitor)) return true;
+  const forwarded = (request.headers.get("x-forwarded-proto") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  return forwarded === "http";
+}
+
+function canonicalHostRedirect(request, url) {
+  const host = requestHost(request, url);
+  if (host !== APEX_HOST && host !== CANONICAL_HOST) return null;
+  if (host === CANONICAL_HOST && !requestIsHttp(request, url)) return null;
+  return Response.redirect(CANONICAL_ORIGIN + url.pathname + url.search, 301);
+}
+
+function redirectOrigin(request, url) {
+  const host = requestHost(request, url);
+  if (host === APEX_HOST || host === CANONICAL_HOST) return CANONICAL_ORIGIN;
+  return url.origin;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const hostRedirect = canonicalHostRedirect(request, url);
+    if (hostRedirect) return hostRedirect;
+
     const rawPath = url.pathname;
     const path = rawPath.replace(/\/$/, "") || "/";
     const lower = path.toLowerCase();
+    const origin = redirectOrigin(request, url);
 
     if (lower === "/robots.txt" || lower === "/sitemap.xml") {
       const assetPath = lower === "/robots.txt" ? "/robots.txt" : "/sitemap.xml";
-      const assetRes = await env.ASSETS.fetch(new Request(new URL(assetPath, url.origin), request));
+      const assetRes = await env.ASSETS.fetch(new Request(new URL(assetPath, origin), request));
       const assetType = assetRes.headers.get("content-type") || "";
       if (assetRes.ok && !assetType.includes("text/html")) {
         const headers = new Headers(assetRes.headers);
@@ -176,12 +216,12 @@ export default {
 
     const dest = redirects[lower];
     if (dest && dest.toLowerCase() !== lower) {
-      return Response.redirect(new URL(dest + url.search, url.origin), 301);
+      return Response.redirect(new URL(dest + url.search, origin), 301);
     }
 
     const canon = canonicalByLower[lower];
     if (canon && canon !== path) {
-      return Response.redirect(new URL(canon + url.search, url.origin), 301);
+      return Response.redirect(new URL(canon + url.search, origin), 301);
     }
 
     const assetRes = await env.ASSETS.fetch(request);
@@ -204,7 +244,7 @@ export default {
       return assetRes;
     }
 
-    const page = await env.ASSETS.fetch(new Request(new URL("/404.html", url.origin), request));
+    const page = await env.ASSETS.fetch(new Request(new URL("/404.html", origin), request));
     const headers = new Headers(page.headers);
     headers.set("content-type", "text/html; charset=utf-8");
     return new Response(page.body, { status: 404, headers });
