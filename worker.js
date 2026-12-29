@@ -148,16 +148,52 @@ const canonicalByLower = Object.fromEntries(
   canonicalPaths.map((p) => [p.toLowerCase(), p])
 );
 
+const CANONICAL_HOST = "www.bigbasssigns.com";
+const CANONICAL_ORIGIN = "https://www.bigbasssigns.com";
+const APEX_HOST = "bigbasssigns.com";
+
+function requestHost(request, url) {
+  return (request.headers.get("host") || url.hostname).split(":")[0].toLowerCase();
+}
+
+function requestIsHttp(request, url) {
+  if (url.protocol === "http:") return true;
+  const visitor = request.headers.get("cf-visitor") || "";
+  if (/"scheme"\s*:\s*"http"/i.test(visitor)) return true;
+  const forwarded = (request.headers.get("x-forwarded-proto") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  return forwarded === "http";
+}
+
+function canonicalHostRedirect(request, url) {
+  const host = requestHost(request, url);
+  if (host !== APEX_HOST && host !== CANONICAL_HOST) return null;
+  if (host === CANONICAL_HOST && !requestIsHttp(request, url)) return null;
+  return Response.redirect(CANONICAL_ORIGIN + url.pathname + url.search, 301);
+}
+
+function redirectOrigin(request, url) {
+  const host = requestHost(request, url);
+  if (host === APEX_HOST || host === CANONICAL_HOST) return CANONICAL_ORIGIN;
+  return url.origin;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const hostRedirect = canonicalHostRedirect(request, url);
+    if (hostRedirect) return hostRedirect;
+
     const rawPath = url.pathname;
     const path = rawPath.replace(/\/$/, "") || "/";
     const lower = path.toLowerCase();
+    const origin = redirectOrigin(request, url);
 
     if (lower === "/robots.txt" || lower === "/sitemap.xml") {
       const assetPath = lower === "/robots.txt" ? "/robots.txt" : "/sitemap.xml";
-      const assetRes = await env.ASSETS.fetch(new Request(new URL(assetPath, url.origin), request));
+      const assetRes = await env.ASSETS.fetch(new Request(new URL(assetPath, origin), request));
       const assetType = assetRes.headers.get("content-type") || "";
       if (assetRes.ok && !assetType.includes("text/html")) {
         const headers = new Headers(assetRes.headers);
@@ -173,12 +209,12 @@ export default {
 
     const dest = redirects[lower];
     if (dest && dest.toLowerCase() !== lower) {
-      return Response.redirect(new URL(dest + url.search, url.origin), 301);
+      return Response.redirect(new URL(dest + url.search, origin), 301);
     }
 
     const canon = canonicalByLower[lower];
     if (canon && canon !== path) {
-      return Response.redirect(new URL(canon + url.search, url.origin), 301);
+      return Response.redirect(new URL(canon + url.search, origin), 301);
     }
 
     const assetRes = await env.ASSETS.fetch(request);
@@ -201,7 +237,7 @@ export default {
       return assetRes;
     }
 
-    const page = await env.ASSETS.fetch(new Request(new URL("/404.html", url.origin), request));
+    const page = await env.ASSETS.fetch(new Request(new URL("/404.html", origin), request));
     const headers = new Headers(page.headers);
     headers.set("content-type", "text/html; charset=utf-8");
     return new Response(page.body, { status: 404, headers });
