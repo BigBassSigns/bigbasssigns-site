@@ -214,6 +214,38 @@ export default {
       }
     }
 
+    // Corrected Goat & Seed photos are stored as base64 because this deployment
+    // workflow cannot upload binary files through the GitHub connector.
+    const correctedPhotos = {
+      "/photos/banner-goat-upright.jpg": "banner-goat-upright-20270101",
+      "/photos/yard-goat-tree-signs.jpg": "yard-goat-tree-signs-20270101",
+    };
+    if (Object.prototype.hasOwnProperty.call(correctedPhotos, lower) &&
+        (request.method === "GET" || request.method === "HEAD")) {
+      const etag = '"' + correctedPhotos[lower] + '"';
+      const headers = {
+        "content-type": "image/jpeg",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": etag,
+      };
+      if (request.headers.get("if-none-match") === etag) {
+        return new Response(null, { status: 304, headers });
+      }
+      const suffixes = lower === "/photos/yard-goat-tree-signs.jpg"
+        ? [".b64", ".b64.2", ".b64.3"]
+        : [".b64"];
+      let text = "";
+      for (const suffix of suffixes) {
+        const encoded = await env.ASSETS.fetch(new Request(new URL(lower + suffix, origin)));
+        if (!encoded.ok) return new Response("Photo unavailable", { status: 502 });
+        text += (await encoded.text()).trim();
+      }
+      const binary = atob(text);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      return new Response(request.method === "HEAD" ? null : bytes, { status: 200, headers });
+    }
+
     const dest = redirects[lower];
     if (dest && dest.toLowerCase() !== lower) {
       return Response.redirect(new URL(dest + url.search, origin), 301);
