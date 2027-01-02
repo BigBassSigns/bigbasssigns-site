@@ -231,9 +231,16 @@ export default {
       if (request.headers.get("if-none-match") === etag) {
         return new Response(null, { status: 304, headers });
       }
-      const encoded = await env.ASSETS.fetch(new Request(new URL(lower + ".b64", origin)));
-      if (!encoded.ok) return new Response("Photo unavailable", { status: 502 });
-      const binary = atob((await encoded.text()).trim());
+      const suffixes = lower === "/photos/yard-goat-tree-signs.jpg"
+        ? [".b64", ".b64.2", ".b64.3"]
+        : [".b64"];
+      let text = "";
+      for (const suffix of suffixes) {
+        const encoded = await env.ASSETS.fetch(new Request(new URL(lower + suffix, origin)));
+        if (!encoded.ok) return new Response("Photo unavailable", { status: 502 });
+        text += (await encoded.text()).trim();
+      }
+      const binary = atob(text);
       const bytes = new Uint8Array(binary.length);
       for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
       return new Response(request.method === "HEAD" ? null : bytes, { status: 200, headers });
